@@ -215,3 +215,10 @@ TextMate users can use Ag with [my fork](https://github.com/ggreer/AckMate) of t
 * [fzf](https://github.com/junegunn/fzf) - A command-line fuzzy finder 
 * [ripgrep](https://github.com/BurntSushi/ripgrep)
 * [Sack](https://github.com/sampson-chen/sack) - A utility that wraps Ack and Ag. It removes a lot of repetition from searching and opening matching files.
+
+---
+
+## 保存价值与利用方案（元枢体系收编备注）
+
+- **保存价值**：27125★ 的高星仓库，比 ack 更快的代码搜索工具，本地资料检索实现参照。上游已实质停更，属高价值无人接盘仓库；许可 Apache-2.0，档位「纯引用」。
+- **利用方案**：按「纯引用」档位归档；元枢体系按需参照其设计与实现，后续可结合业务线做深读或适配。
